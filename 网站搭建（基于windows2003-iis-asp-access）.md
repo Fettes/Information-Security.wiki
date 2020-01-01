@@ -3,7 +3,7 @@
 应用最为广泛的网络协议。所有的WWW文件都必须遵守这个标准。
 #### HTTP header
 ![HTTP hearder.png](https://upload-images.jianshu.io/upload_images/20683472-b3227af9017f080e.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-- 响应码(HTTP Status Code)：图中结果的第一行里面的200 （详情可参考[https://www.jianshu.com/p/65dbf07d3610](https://www.jianshu.com/p/65dbf07d3610))
+- 响应码(HTTP Status Code)：图中结果的第一行里面的200 （详情可参考[响应码介绍](https://github.com/Fettes/Information-Security/wiki/%E5%93%8D%E5%BA%94%E7%A0%81%E4%BB%8B%E7%BB%8D))
 - Date：表示请求的日期时间
 - Content-type：表示请求体的多媒体类型 （用于POST和PUT请求中）
 - Content-Length：以八位字节数组（8位的字节）表示的请求体的长度
