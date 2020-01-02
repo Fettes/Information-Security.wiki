@@ -92,3 +92,53 @@ net stop <service>    #关闭服务
 
 ![user](https://upload-images.jianshu.io/upload_images/20683472-070dc6a85c0350cc.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 
+最重要的Administrator，她是管理计算机（域）的内置账户。
+WDAGUtilityAccount，这是系统为windows defender应用程序防护方案管理和使用的用户账户，是由win10的defender包含的用户组。
+DefaultAccount，这是系统管理的用户账户（default——默认）。
+Guest，这是供来宾访问计算机或访问域的内置账户。
+
+###### 添加新用户
+只有管理员权限才能添加。
+
+![add-user](https://upload-images.jianshu.io/upload_images/20683472-876ac6162e36af93.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+###### 提权
+有些话不宜多说。
+
+![admin](https://upload-images.jianshu.io/upload_images/20683472-d6bdeb120793190b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+###### 删除
+赶紧删掉。赶紧删掉。
+
+![delete](https://upload-images.jianshu.io/upload_images/20683472-28346d9fdfb93f09.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+###### 查找与变更
+比如当我们想要激活电脑上的客人账户时，我们使用net user guest /active:yes。
+当我们想要查找一个账户的属性时，输入
+
+```
+net user <UserName>
+```
+
+![details](https://upload-images.jianshu.io/upload_images/20683472-473aecd9db0bf57a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+当我们想要启动客人账户，并且为这个账户设置一个密码，比如12345。
+操作的方法就是输入net user guest 12345。
+如果我们想改变当前使用账户的账户密码，和上面指令一样。
+
+```
+net user<space><UserName><space><password>
+```
+- net share
+会看到共享的东西。
+
+![share](https://upload-images.jianshu.io/upload_images/20683472-e94f5e2cbb291af2.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+现在我们看见电脑的几个盘符都显示默认共享，这就说明如果别人知道我们电脑的账号密码，并且在同一个网络下，我们的硬盘中的内容，也能被之前那种命令访问。然后就算别人不知道你的账号和密码，也是可以爆破出来的。
+
+实战小例子：
+
+
+
+
+
