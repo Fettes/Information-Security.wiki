@@ -136,7 +136,7 @@ net user<space><UserName><space><password>
 
 现在我们看见电脑的几个盘符都显示默认共享，这就说明如果别人知道我们电脑的账号密码，并且在同一个网络下，我们的硬盘中的内容，也能被之前那种命令访问。然后就算别人不知道你的账号和密码，也是可以爆破出来的。
 
-实战小例子：
+实战小例子：[攻击实例](https://github.com/Fettes/Information-Security/wiki/%E5%88%A9%E7%94%A8Dos%E5%91%BD%E4%BB%A4%E5%AE%9E%E7%8E%B0%E6%9C%80%E5%9F%BA%E7%A1%80%E6%B8%97%E9%80%8F)
 
 
 
