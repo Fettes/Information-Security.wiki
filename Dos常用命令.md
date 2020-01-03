@@ -138,7 +138,21 @@ net user<space><UserName><space><password>
 
 实战小例子：[攻击实例](https://github.com/Fettes/Information-Security/wiki/%E5%88%A9%E7%94%A8Dos%E5%91%BD%E4%BB%A4%E5%AE%9E%E7%8E%B0%E6%9C%80%E5%9F%BA%E7%A1%80%E6%B8%97%E9%80%8F)
 
+- **netstat***\
+当我们想查看已经打开的端口时，我们使用的指令是netstat -a，在查看端口的网络连接状况时则使用netstat -n，常用的方式为有netstat -an。
 
+![netstat](https://upload-images.jianshu.io/upload_images/20683472-a061fe23a05ca931.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+- **at***\
+设定计划任务。Win8之后就弃用了。
+
+![at](https://upload-images.jianshu.io/upload_images/20683472-735601679f2eb96a.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+现在改成用schtasks.exe
+
+![image.png](https://upload-images.jianshu.io/upload_images/20683472-e073cb557ccbdf77.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
+详情转载：[https://www.cnblogs.com/Sumarua/p/11774129.html](https://www.cnblogs.com/Sumarua/p/11774129.html)
 
 
 
